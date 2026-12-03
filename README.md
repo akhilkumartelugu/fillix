@@ -31,6 +31,7 @@ FILLIX uses **AI, OCR and document processing** to read a user's documents, matc
 - **Exams section:** 19 entrance exams (JEE, TG EAPCET, NEET, CUET, GATE, CAT, UGC NET and more), matched to the student's education level (Intermediate, Undergraduate or Postgraduate), with search, field filters and official website links
 - Document list that accepts PDF, JPG, PNG, Word, PowerPoint and Excel files
 - Browser-based converter: image to PDF, JPG, PNG, Word, PowerPoint or Excel, with an optional target file size
+- Modular codebase: markup in `index.html`, all behavior in `app.js` (loaded with `defer`)
 
 ## Planned features
 
@@ -47,38 +48,10 @@ FILLIX uses **AI, OCR and document processing** to read a user's documents, matc
 
 | | Current | Planned |
 |---|---|---|
-| Front end | HTML, CSS, JavaScript | React |
+| Front end | HTML + CSS (`index.html`), JavaScript (`app.js`) | React |
 | Storage | Browser `localStorage` | PostgreSQL, encrypted file storage |
 | Back end | None | Python (FastAPI) or Node.js |
 | AI | None (simulated demo) | OCR (Tesseract or cloud) and an LLM |
 | Libraries | JSZip (Office file output) | |
 
-## Roadmap
-
-- [x] **Phase 1, prototype:** interface, scholarships, exams, converter, simulated demo
-- [ ] **Phase 2, real extraction:** backend, OCR on one document type, structured output
-- [ ] **Phase 3, smart checking:** cross-document validation, accuracy testing
-- [ ] **Phase 4, accounts and security:** login, encrypted storage, data deletion, privacy policy
-- [ ] **Phase 5, reach:** Indian languages, voice, pilot with real students
-
-## Run it locally
-
-No build step. Download or clone the repo and open `index.html` in a browser.
-
-## Limitations
-
-- Extraction in the demo is **simulated**. Nothing is read from real documents yet.
-- Data is stored only in your browser. Clearing site data erases it.
-- Exam and scholarship details are a guide. Always confirm eligibility, dates and fees on the official website.
-- Do not upload or commit real ID documents or personal data.
-- FILLIX will never submit a form for the user.
-
-## Vision and mission
-
-**Vision: making forms accessible to everyone.** Make complicated forms easy to complete, support people who struggle with technology or complicated language, and add Indian-language and voice support.
-
-**Mission:** save time, reduce errors before submission, and help students, first-time applicants and less digital-savvy users.
-
-## Team
-
-**Catalyst Crew**
+## Project structure
