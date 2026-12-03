@@ -54,4 +54,32 @@ FILLIX uses **AI, OCR and document processing** to read a user's documents, matc
 | AI | None (simulated demo) | OCR (Tesseract or cloud) and an LLM |
 | Libraries | JSZip (Office file output) | |
 
-## Project structure
+## Roadmap
+
+- [x] **Phase 1, prototype:** interface, scholarships, exams, converter, simulated demo
+- [ ] **Phase 2, real extraction:** backend, OCR on one document type, structured output
+- [ ] **Phase 3, smart checking:** cross-document validation, accuracy testing
+- [ ] **Phase 4, accounts and security:** login, encrypted storage, data deletion, privacy policy
+- [ ] **Phase 5, reach:** Indian languages, voice, pilot with real students
+
+## Run it locally
+
+No build step. Download or clone the repo and open `index.html` in a browser.
+
+## Limitations
+
+- Extraction in the demo is **simulated**. Nothing is read from real documents yet.
+- Data is stored only in your browser. Clearing site data erases it.
+- Exam and scholarship details are a guide. Always confirm eligibility, dates and fees on the official website.
+- Do not upload or commit real ID documents or personal data.
+- FILLIX will never submit a form for the user.
+
+## Vision and mission
+
+**Vision: making forms accessible to everyone.** Make complicated forms easy to complete, support people who struggle with technology or complicated language, and add Indian-language and voice support.
+
+**Mission:** save time, reduce errors before submission, and help students, first-time applicants and less digital-savvy users.
+
+## Team
+
+**Catalyst Crew**
