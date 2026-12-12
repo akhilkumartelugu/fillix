@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="FILLIX keeps your student profile, documents and scholarship applications in one place.">
 <meta name="theme-color" content="#0a0909">
+<meta property="og:title" content="FILLIX – Scholarship application manager">
+<meta property="og:description" content="Keep your student profile, documents and scholarship applications in one place.">
+<meta property="og:type" content="website">
+<link rel="manifest" href="manifest.webmanifest">
 <title>FILLIX – Scholarship application manager</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0909'/%3E%3Ctext x='32' y='46' font-family='Arial' font-size='42' font-weight='800' text-anchor='middle' fill='%23e5262d'%3EF%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -105,8 +109,35 @@ input[name="ifsc"],#f-ifsc{text-transform:uppercase}
   .filters input,.filters select{max-width:none}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
+
+/* Added features */
+[hidden]{display:none!important}
+html[data-theme="light"]{--bg:#faf7f7;--panel:#fff;--line:#e3d9d9;--text:#1c1717;--mute:#6a5d5d;--ok:#1d7a3f;--amber:#a76a00;color-scheme:light}
+.dense .card{padding:12px;margin-bottom:10px}.dense .li{padding:5px 0}.dense main{padding:18px}
+.focus .side{display:none}.focus .app{grid-template-columns:minmax(0,1fr)}.focus main{margin:0 auto}
+.nomotion *,.nomotion *::before,.nomotion *::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+.card:hover{border-color:color-mix(in srgb,var(--red) 45%,var(--line))}
+.btn:active{transform:scale(.97)}
+.crumb{margin-bottom:10px}
+.copyable{cursor:pointer;border-radius:8px;padding:2px 4px;margin:-2px -4px}.copyable:hover{background:var(--bg)}
+.bm{margin-top:8px}
+.dlg{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:12px;padding:0;width:min(560px,92vw);max-height:84vh}
+.dlg::backdrop{background:rgba(0,0,0,.6)}.dw{padding:16px}.dbody{margin-top:12px}
+.dw input[type=checkbox]{width:auto;margin-right:8px}.dw input[type=color]{width:60px;height:36px;padding:2px}.dw input[type=range]{padding:0}
+.fxl{list-style:none;margin:10px 0 0;padding:0;max-height:50vh;overflow:auto}
+.fxl li{padding:9px 10px;border-radius:8px;cursor:pointer}
+.fxl li[aria-selected="true"],.fxl li:hover{background:var(--bg);box-shadow:inset 3px 0 var(--red)}
+.toasts{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);display:grid;gap:8px;z-index:60;width:max-content;max-width:90vw}
+.toast{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--red);padding:9px 14px;border-radius:8px}
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));display:grid;gap:8px;z-index:30}
+.fab .btn{width:44px;height:44px;border-radius:50%;padding:0;font-size:18px;line-height:1}
+.fx-prog{position:fixed;top:0;left:0;right:0;height:3px;z-index:50}.fx-prog i{display:block;height:100%;width:0;background:var(--red)}
+.offline{position:fixed;top:0;left:0;right:0;z-index:55;background:#6b5320;color:#fff;text-align:center;padding:6px 12px;font-size:13px}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}main>*{animation:fxin .25s ease both}@keyframes fxin{from{opacity:0;transform:translateY(6px)}}}
+@media print{html[data-theme]{--bg:#fff;--panel:#fff;--line:#bbb;--text:#000;--mute:#444}.side,.fab,.fx-prog,.crumb,.toasts,.offline,.bm,.btn{display:none!important}.app{display:block}.card{break-inside:avoid}}
 </style>
 <script src="app.js" defer></script>
+<script src="features.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#v">Skip to content</a>
